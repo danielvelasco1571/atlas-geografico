@@ -614,6 +614,42 @@ table.clt td{padding:2px 3px!important;font-size:11px;text-align:right}svg.clim 
 .gclim{max-width:520px;margin:0 auto;background:var(--surface-1,#fff);border-radius:8px;padding:6px}.gclim4{display:grid;grid-template-columns:1fr 1fr;gap:8px}.gclim4>div{background:var(--surface-1,#fff);border-radius:8px;padding:4px}.gc4t{font-weight:700;font-size:13px;margin:2px 4px}
 .gmig{fill:none;stroke:#7b3294;stroke-width:4;vector-effect:non-scaling-stroke;stroke-linecap:round}.gmigh{fill:#7b3294}
 .gfil{display:flex;flex-direction:column;gap:8px}.gfr{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13.5px}.gfr b{margin-right:4px}
+/* ---- comercio exterior (OEC) ---- */
+.tip{z-index:3000}
+.trov{position:fixed;inset:0;z-index:2000;background:rgba(20,24,32,.45);display:flex;align-items:center;justify-content:center;padding:2vh 2vw}
+.trp{background:var(--surface-1,#fff);border-radius:14px;width:100%;max-width:1500px;height:100%;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.trh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line-2,#ddd)}
+.trh h3{margin:2px 0 0;font-size:24px}
+.trctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}
+.trctl select{font:inherit;padding:3px 6px}
+.trb{flex:1;display:flex;gap:16px;padding:14px 18px;overflow:auto;flex-wrap:wrap}
+.trl{flex:1 1 300px;max-width:380px;min-width:260px;font-size:14px;line-height:1.5}
+.trl p{margin:0 0 10px}
+.trr{flex:999 1 600px;display:flex;gap:14px;flex-wrap:wrap;min-width:0}
+.trbox{flex:1 1 420px;min-width:0;display:flex;flex-direction:column}
+.trbox h4{margin:0 0 6px;font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.trtm{position:relative;height:min(62vh,620px);min-height:320px;background:#f3f1ec;border-radius:6px;overflow:hidden}
+.trmap .tc{position:absolute;box-sizing:border-box;border:1px solid rgba(255,255,255,.9);padding:3px 5px;overflow:hidden;color:#fff;line-height:1.08;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between}
+.trmap .tc.dk{color:#1b1b1b}
+.trmap .tc:hover{filter:brightness(1.12);outline:2px solid #111;z-index:2}
+.trmap .tn{display:block;font-weight:600;overflow-wrap:anywhere}
+.trmap .tv{display:block;opacity:.92}
+.trkey{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:11.5px;margin-top:6px}
+.trkey span{display:inline-flex;align-items:center;gap:4px;cursor:pointer;opacity:.9}
+.trkey span.on{font-weight:700;opacity:1;text-decoration:underline}
+.trkey i{width:11px;height:11px;border-radius:2px;display:inline-block}
+.trmini{position:relative;height:170px;margin:8px 0 4px;border-radius:6px;overflow:hidden}
+.trmini .tc{cursor:pointer}
+.trwbox{background:#dfe9f2;border-radius:6px;padding:6px}
+.trw{width:100%;height:auto;max-height:60vh;display:block}
+.trw path{stroke:#fff;stroke-width:.3;vector-effect:non-scaling-stroke;cursor:pointer}
+.trw path:hover{stroke:#111;stroke-width:1.2}
+.trleg{display:grid;grid-template-columns:repeat(10,1fr);gap:0;margin-top:6px;font-size:11px}
+.trleg i{height:10px;display:block}
+.trleg span{grid-row:2}
+.trleg span:nth-of-type(1){grid-column:1/4}.trleg span:nth-of-type(2){grid-column:5/7;text-align:center}.trleg span:nth-of-type(3){grid-column:8/11;text-align:right}
+.tbp{color:#1a7a3a}.tbn{color:#b2182b}
+.trsec table.mini td:nth-child(2){white-space:nowrap}
 </style>
 </head>
 <body>
@@ -1083,7 +1119,7 @@ function emptyDetail(){
   <ul>
    <li><b>${nG.toLocaleString('es')}</b> prácticos de Geografía, <b>${nA.toLocaleString('es')}</b> de Geografía de Asturias y <b>${nW}</b> paisajes y prácticos de ampliación; todos con imagen, análisis, explicación y ficha técnica.</li>
    <li><b>${LUG.length.toLocaleString('es')}</b> lugares: países, comunidades, provincias, concejos, estados, ciudades, cordilleras, ríos, mares y biomas, con su ficha de Wikipedia y los prácticos que les corresponden.</li>
-   <li>Encima del mapa puedes cambiar a otros mapas: el <b>físico de repaso</b> (unos 4.500 elementos del relieve, las aguas y los mares del planeta, con modo repaso y preguntas al azar), el de <b>espacios protegidos de España</b> (todos los ENP por categoría, Red Natura 2000, Ramsar y Reservas de la Biosfera), el <b>político</b> (países, subdivisiones de primer orden y capitales de todo el mundo) y los mapas de <b>geografía humana</b> y <b>geografía económica</b>, con indicadores del Banco Mundial por países y del INE por provincias, pirámides de población, ciudades, áreas urbanas, industria, cinturones agrarios y recursos.</li><li>En <b>Capas</b> de los mapas general y físico hay además corrientes marinas, <b>climogramas</b> de unas 540 estaciones (con su clima de Köppen) y la <b>circulación atmosférica general</b>. El mapa humano añade flujos migratorios y Patrimonio Mundial; el económico, grandes puertos y aeropuertos, rutas marítimas, estrechos estratégicos y organizaciones internacionales.</li>
+   <li>Encima del mapa puedes cambiar a otros mapas: el <b>físico de repaso</b> (unos 4.500 elementos del relieve, las aguas y los mares del planeta, con modo repaso y preguntas al azar), el de <b>espacios protegidos de España</b> (todos los ENP por categoría, Red Natura 2000, Ramsar y Reservas de la Biosfera), el <b>político</b> (países, subdivisiones de primer orden y capitales de todo el mundo) y los mapas de <b>geografía humana</b> y <b>geografía económica</b>, con indicadores del Banco Mundial por países y del INE por provincias, pirámides de población, ciudades, áreas urbanas, industria, cinturones agrarios y recursos. En el mapa económico, la ficha de cada país incluye su <b>comercio exterior</b> (OEC, 2018-2024): gráficos interactivos de qué exporta e importa y con quién, y el <b>saldo comercial bilateral</b>, que también puede colorear el mapa.</li><li>En <b>Capas</b> de los mapas general y físico hay además corrientes marinas, <b>climogramas</b> de unas 540 estaciones (con su clima de Köppen) y la <b>circulación atmosférica general</b>. El mapa humano añade flujos migratorios y Patrimonio Mundial; el económico, grandes puertos y aeropuertos, rutas marítimas, estrechos estratégicos y organizaciones internacionales.</li>
    <li>El filtro <b>Sección</b> permite acotar el mapa a cualquier sección de cualquier tema sin elegir antes el tema.</li>
    <li>El selector <b>Física / Humana y económica</b> cambia el mapa base (relieve sombreado y ríos, o mapa político), los grupos temáticos y los lugares.</li>
    <li>Los documentos de ámbito nacional o regional (mapas y gráficos de conjunto) se ocultan en el mapa; actívalos con «Documentos de conjunto».</li>
@@ -3213,6 +3249,184 @@ gStart=function(){ const c=gcfg(); if(!GNEW2.has(c.tipo)) return gEnsure(['pol',
       if(c.prio&&GS.st[q.key]&&gWeak(GS.st[q.key])===0&&Math.random()<.6) continue; used.add(q.key); qs.push(q); }
     const L=$('gLoad'); if(L) L.remove(); if(!qs.length){ alert('No hay preguntas posibles con estos filtros (prueba con otro ámbito, continente o tipo de práctico).'); return; }
     G2={qs:gShuffle(qs),i:0,res:[],locked:false}; gRender(); }).catch(e=>{ console.warn(e); const L=$('gLoad'); if(L) L.textContent='No se han podido cargar los datos (deja la carpeta img_geo junto al HTML).'; }); };
+
+/* ================= COMERCIO EXTERIOR (OEC · BACI HS17): TREEMAPS Y SALDO COMERCIAL ================= */
+let TR=null,TRL=null; S.tb=null; S.trv={f:'x',y:2024,lv:'h4',sec:-1,c:null,hist:[]};
+const TRCONT={na:['Norteamérica','#2f6fd6'],sa:['Sudamérica','#2fa84f'],eu:['Europa','#a33fc4'],as:['Asia','#d23b2f'],af:['África','#e08a1e'],oc:['Oceanía','#d4b000'],xx:['Otros','#888']};
+const TBPAL=['#a50026','#d73027','#f46d43','#fdae61','#fee08b','#d9ef8b','#a6d96a','#66bd63','#1a9850','#006837'];
+function ensureTrade(){ if(TR) return Promise.resolve(TR); if(TRL) return TRL;
+  TRL=loadData('trade.js','__GEO_TRADE').then(d=>{ TR=d; TR.ci={}; TR.c.forEach((c,i)=>TR.ci[c[0]]=i); TR.inb={}; TR.bc={}; TR.pol=new Array(TR.c.length).fill(-1);
+    if(POL) POL.c.forEach((c,i)=>{ const j=trIdx(c); if(j!=null&&TR.pol[j]<0) TR.pol[j]=i; });
+    buildDstCats(); return TR; }).catch(e=>{ TRL=null; throw e; }); return TRL; }
+function trIdx(c){ if(!TR||!c) return null; const a=TR.ci[String(c.i||'').toLowerCase()]; return a!=null?a:(TR.ci[String(c.a3||'').toLowerCase()]??null); }
+function trIso(iso){ return TR?TR.ci[String(iso).toLowerCase()]??null:null; }
+function trName(j){ const p=TR.pol[j]; return p>=0?POL.c[p].n:TR.c[j][1]; }
+function trY(y){ return String(Math.max(2018,Math.min(2024,y||2024))); }
+function trTot(f,j,y){ const t=TR['t'+f][trY(y)]; return t?(t[j]||0):0; }
+function trOut(j,y){ const L=TR.b[trY(y)][j]; const m=new Map(); if(L) for(let i=0;i<L.length;i+=2) m.set(L[i],L[i+1]); return m; }
+function trIn(j,y){ const Y=trY(y); if(!TR.inb[Y]){ const A={}; Object.entries(TR.b[Y]).forEach(([e,L])=>{ for(let i=0;i<L.length;i+=2) (A[L[i]]=A[L[i]]||[]).push(+e,L[i+1]); }); TR.inb[Y]=A; }
+  const L=TR.inb[Y][j]; const m=new Map(); if(L) for(let i=0;i<L.length;i+=2) m.set(L[i],L[i+1]); return m; }
+function trPart(f,j,y){ return f==='x'?trOut(j,y):trIn(j,y); }
+function trProd(f,j,y){ const L=TR[f][trY(y)][j]; const o=[]; if(L) for(let i=0;i<L.length;i+=2) o.push([L[i],L[i+1]]); return o; }
+function trBal(j,y){ const k=j+'_'+trY(y); if(TR.bc[k]) return TR.bc[k]; const X=trOut(j,y), M=trIn(j,y), B=new Map(); new Set([...X.keys(),...M.keys()]).forEach(p=>B.set(p,(X.get(p)||0)-(M.get(p)||0))); TR.bc[k]=B; return B; }
+function trRank(f,j,y){ const t=TR['t'+f][trY(y)]; const v=t[j]||0; return Object.values(t).filter(x=>x>v).length+1; }
+/* importes en miles de USD */
+function fmU(k,short){ const v=Math.abs(k)*1000, sg=k<0?'−':''; const f=(x,d)=>x.toLocaleString('es',{maximumFractionDigits:d,minimumFractionDigits:0});
+  if(v>=1e9) return sg+f(v/1e9,v>=1e11?0:v>=1e10?1:2)+(short?' mil M$':' mil millones de USD'); if(v>=1e6) return sg+f(v/1e6,v>=1e8?0:1)+(short?' M$':' millones de USD'); if(v>=1e3) return sg+f(v/1e3,0)+(short?' mil $':' mil USD'); return sg+f(v,0)+(short?' $':' USD'); }
+const pctS=(a,b)=>b?(a/b*100).toLocaleString('es',{maximumFractionDigits:a/b<.01?2:1})+' %':'';
+function hexMix(h,a){ const n=parseInt(h.slice(1),16); let r=n>>16,g=n>>8&255,b=n&255; const t=a>0?255:0, w=Math.abs(a); r=Math.round(r+(t-r)*w); g=Math.round(g+(t-g)*w); b=Math.round(b+(t-b)*w); return '#'+((1<<24)|(r<<16)|(g<<8)|b).toString(16).slice(1); }
+function lum(h){ const n=parseInt(h.slice(1),16); return (.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255; }
+/* ---- treemap squarificado ---- */
+function squarify(vals,x,y,w,h){ const tot=vals.reduce((a,b)=>a+b,0); const R=new Array(vals.length); if(tot<=0||w<=0||h<=0) return R; const A=vals.map(v=>v*w*h/tot); let i=0;
+  const worst=(s,mx,mn,sh)=>Math.max(sh*sh*mx/(s*s),s*s/(sh*sh*mn));
+  while(i<A.length){ const sh=Math.min(w,h); let s=A[i],mx=A[i],mn=A[i],j=i+1,best=worst(s,mx,mn,sh);
+    while(j<A.length){ const s2=s+A[j], w2=worst(s2,Math.max(mx,A[j]),Math.min(mn,A[j]),sh); if(w2>best) break; s=s2; mx=Math.max(mx,A[j]); mn=Math.min(mn,A[j]); best=w2; j++; }
+    if(w>=h){ const cw=s/h; let yy=y; for(let k=i;k<j;k++){ const hh=A[k]/cw; R[k]=[x,yy,cw,hh]; yy+=hh; } x+=cw; w-=cw; }
+    else { const rh=s/w; let xx=x; for(let k=i;k<j;k++){ const ww=A[k]/rh; R[k]=[xx,y,ww,rh]; xx+=ww; } y+=rh; h-=rh; }
+    i=j; } return R; }
+/* grupos: [{n,c,items:[{n,v,t,on}]}] */
+function treemap(host,groups,o){ host.innerHTML=''; host.classList.add('trmap'); const W=host.clientWidth||600, H=host.clientHeight||400; const tot=groups.reduce((a,g)=>a+g.v,0); if(!tot){ host.innerHTML='<div class="note">Sin datos.</div>'; return; }
+  const G=groups.filter(g=>g.v>0).sort((a,b)=>b.v-a.v); const GR=squarify(G.map(g=>g.v),0,0,W,H); let html='';
+  G.forEach((g,gi)=>{ const [gx,gy,gw,gh]=GR[gi]; if(!gw||!gh) return; const it=g.items.filter(x=>x.v>0).sort((a,b)=>b.v-a.v); const IR=squarify(it.map(x=>x.v),gx,gy,gw,gh);
+    it.forEach((x,k)=>{ const r=IR[k]; if(!r) return; const [cx,cy,cw,ch]=r; const col=hexMix(g.c,[0,.1,-.08,.18,.05,-.14][k%6]); const dark=lum(col)>.62;
+      const lw=Math.max(4,...String(x.n).split(/\s+/).map(w=>w.length)); let fs=Math.min(46,Math.sqrt(cw*ch)/7.5,(cw-7)/(lw*.6)); let lab='';
+      if(fs>=7.5&&ch>fs*1.3){ const nm=esc(x.n); lab=`<span class="tn" style="font-size:${fs.toFixed(1)}px">${nm}</span>`; if(ch>fs*2.9&&cw>44) lab+=`<span class="tv" style="font-size:${Math.max(9,fs*.82).toFixed(1)}px">${fmU(x.v,true)}</span>`; }
+      html+=`<div class="tc${dark?' dk':''}" data-g="${gi}" data-k="${k}" style="left:${cx.toFixed(1)}px;top:${cy.toFixed(1)}px;width:${cw.toFixed(1)}px;height:${ch.toFixed(1)}px;background:${col}">${lab}</div>`; }); });
+  host.innerHTML=html; const get=e=>{ const t=e.target.closest('.tc'); if(!t) return null; const g=G[+t.dataset.g]; return [g,g.items.filter(x=>x.v>0).sort((a,b)=>b.v-a.v)[+t.dataset.k]]; };
+  host.onpointermove=e=>{ const r=get(e); if(!r){ hideTip(); return; } const [g,x]=r; showTip(`<b>${esc(x.n)}</b><span class="m">${esc(x.t||g.n)}</span><br>${fmU(x.v)} · ${pctS(x.v,tot)} del total${o.tip?o.tip(x,g):''}`,e); };
+  host.onpointerleave=hideTip; host.onclick=e=>{ const r=get(e); if(r&&o.onClick){ hideTip(); o.onClick(r[1],r[0]); } }; }
+function trProdGroups(f,j,y,lv,sec){ const P=trProd(f,j,y); const G=TR.s.map((s,i)=>({n:s[1],c:s[2],v:0,items:[],si:i}));
+  P.forEach(([h,v])=>{ const si=h<0?-h-1:TR.h[h][2]; const g=G[si]; g.v+=v; if(lv==='sec') return; g.items.push(h<0?{n:'Otros productos · '+TR.s[si][1],v,t:TR.s[si][1],si}:{n:TR.h[h][1],v,t:'HS '+TR.h[h][0]+' · '+TR.s[si][1],si,h}); });
+  if(lv==='sec') G.forEach(g=>g.items=[{n:g.n,v:g.v,t:'Sección '+TR.s[g.si][0],si:g.si}]);
+  return sec>=0?G.filter(g=>g.si===sec):G; }
+function trPartGroups(f,j,y){ const M=trPart(f,j,y); const G={}; M.forEach((v,p)=>{ const ct=TR.c[p][2]; const g=G[ct]=G[ct]||{n:TRCONT[ct][0],c:TRCONT[ct][1],v:0,items:[]}; g.v+=v; g.items.push({n:trName(p),v,t:TRCONT[ct][0],p}); }); return Object.values(G); }
+/* ---- texto resumen al estilo de la OEC ---- */
+function trList(a){ return a.length>1?a.slice(0,-1).join(', ')+' y '+a[a.length-1]:a[0]||''; }
+function trSummary(f,j,y){ const n=trName(j), Y=+trY(y), t=trTot(f,j,Y); if(!t) return `<p>No hay datos de ${f==='x'?'exportaciones':'importaciones'} de ${esc(n)} en ${Y}.</p>`;
+  const v5=trTot(f,j,Y-5>=2018?Y-5:2018), y5=Y-5>=2018?Y-5:2018; const P=trProd(f,j,Y).filter(p=>p[0]>=0).slice(0,5); const D=[...trPart(f,j,Y)].sort((a,b)=>b[1]-a[1]).slice(0,5);
+  const vb=f==='x'?'exportó':'importó', nn=f==='x'?'exportador':'importador';
+  let h=`<p>En ${Y}, <b>${esc(n)}</b> ${vb} un total de <b>${fmU(t)}</b>, lo que lo convierte en el ${nn} número <b>${trRank(f,j,Y)}</b> del mundo.</p>`;
+  if(y5<Y&&v5) h+=`<p>Entre ${y5} y ${Y} sus ${f==='x'?'exportaciones':'importaciones'} ${t>=v5?'aumentaron':'disminuyeron'} en ${fmU(Math.abs(t-v5))}, de ${fmU(v5)} a ${fmU(t)} (${t>=v5?'+':'−'}${pctS(Math.abs(t-v5),v5)}).</p>`;
+  if(P.length) h+=`<p>Las principales ${f==='x'?'exportaciones':'importaciones'} fueron ${trList(P.map(([hh,v])=>`<b>${esc(TR.h[hh][1])}</b> (${fmU(v,true)})`))}.</p>`;
+  if(D.length) h+=`<p>Los principales ${f==='x'?'destinos':'orígenes'} fueron ${trList(D.map(([p,v])=>`<b>${esc(trName(p))}</b> (${fmU(v,true)})`))}.</p>`;
+  return h; }
+function trBalSummary(j,y){ const n=trName(j), Y=trY(y), x=trTot('x',j,Y), m=trTot('m',j,Y), B=[...trBal(j,Y)].sort((a,b)=>b[1]-a[1]); const pos=B.filter(b=>b[1]>0).slice(0,5), neg=B.filter(b=>b[1]<0).slice(-5).reverse();
+  let h=`<p>En ${Y}, <b>${esc(n)}</b> exportó ${fmU(x)} e importó ${fmU(m)}: su saldo comercial de bienes fue <b class="${x-m>=0?'tbp':'tbn'}">${x-m>=0?'superávit':'déficit'} de ${fmU(Math.abs(x-m))}</b> (tasa de cobertura ${pctS(x,m)}).</p>`;
+  if(pos.length) h+=`<p>Los saldos bilaterales positivos más altos fueron con ${trList(pos.map(([p,v])=>`<b>${esc(trName(p))}</b> (${fmU(v,true)})`))}.</p>`;
+  if(neg.length) h+=`<p>Los saldos más negativos fueron con ${trList(neg.map(([p,v])=>`<b>${esc(trName(p))}</b> (${fmU(v,true)})`))}.</p>`;
+  return h; }
+/* ---- clasificación del saldo bilateral ---- */
+function tbBreaks(B){ const a=[...B.values()].map(Math.abs).filter(v=>v>0).sort((x,y)=>x-y); if(!a.length) return [1,2,3,4]; return [.2,.4,.6,.8].map(q=>a[Math.min(a.length-1,Math.floor(q*a.length))]); }
+function tbCol(v,br){ if(v==null) return null; let k=br.findIndex(b=>Math.abs(v)<b); if(k<0) k=4; return v>=0?TBPAL[5+k]:TBPAL[4-k]; }
+function tbLegendRows(br){ const f=v=>fmU(v,true); let r=`<div><i style="background:${TBPAL[0]}"></i>menos de −${f(br[3])}</div>`;
+  for(let k=3;k>=1;k--) r+=`<div><i style="background:${TBPAL[4-k]}"></i>−${f(br[k])} a −${f(br[k-1])}</div>`;
+  r+=`<div><i style="background:${TBPAL[4]}"></i>−${f(br[0])} a 0</div><div><i style="background:${TBPAL[5]}"></i>0 a +${f(br[0])}</div>`;
+  for(let k=1;k<=3;k++) r+=`<div><i style="background:${TBPAL[5+k]}"></i>+${f(br[k-1])} a +${f(br[k])}</div>`;
+  return r+`<div><i style="background:${TBPAL[9]}"></i>más de +${f(br[3])}</div>`; }
+/* ---- mapa mundial pequeño (panel) ---- */
+let TRPATH=null;
+function trPaths(){ if(TRPATH) return TRPATH; TRPATH=POL.c.map(c=>c.r.map(r=>flatD(r)+'Z').join('')); return TRPATH; }
+function trWorld(host,j,y){ const B=trBal(j,y), br=tbBreaks(B), P=trPaths(); const pts=[[-180,0],[180,0],[0,85],[0,-60],[-180,60],[180,-60]].map(p=>proj(p[0],p[1])); const xs=pts.map(p=>p[0]), ys=pts.map(p=>p[1]);
+  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys); const sel=TR.pol[j];
+  let s=`<svg viewBox="${x0} ${y0} ${x1-x0} ${y1-y0}" class="trw" preserveAspectRatio="xMidYMid meet">`;
+  POL.c.forEach((c,i)=>{ const t=trIdx(c); const v=i===sel?null:(t!=null?B.get(t):null); const col=i===sel?'#f3c623':(v!=null?tbCol(v,br):'#ece9e3'); s+=`<path d="${P[i]}" fill="${col}" data-tw="${i}"/>`; });
+  host.innerHTML=s+'</svg>'+`<div class="trleg">${TBPAL.map(c=>`<i style="background:${c}"></i>`).join('')}<span>−${fmU(br[3],true)}</span><span>0</span><span>+${fmU(br[3],true)}</span></div>`;
+  const svg=host.querySelector('svg'); svg.onpointermove=e=>{ const p=e.target.dataset&&e.target.dataset.tw; if(p==null){ hideTip(); return; } const c=POL.c[+p], t=trIdx(c); if(+p===sel){ showTip(`<b>${esc(c.n)}</b><span class="m">País seleccionado</span>`,e); return; }
+    const X=trOut(j,y).get(t)||0, M=trIn(j,y).get(t)||0; showTip(`<b>${esc(c.n)}</b><span class="m">Comercio con ${esc(trName(j))} · ${trY(y)}</span>Exportaciones de ${esc(trName(j))}: ${fmU(X,true)}<br>Importaciones: ${fmU(M,true)}<br><b class="${X-M>=0?'tbp':'tbn'}">Saldo: ${X-M>=0?'+':''}${fmU(X-M,true)}</b>`,e); };
+  svg.onpointerleave=hideTip; svg.onclick=e=>{ const p=e.target.dataset&&e.target.dataset.tw; if(p==null) return; const t=trIdx(POL.c[+p]); if(t!=null&&trTot('x',t,y)){ hideTip(); trGo(t); } }; }
+/* ---- panel grande de comercio exterior ---- */
+function trOpen(j){ ensureTrade().then(()=>{ const v=S.trv; if(v.c!=null&&v.c!==j) v.hist.push(v.c); v.c=j; v.sec=-1; trRender(); }).catch(()=>alert('No se encuentra img_geo/trade.js: deja la carpeta img_geo junto al HTML.')); }
+function trGo(j){ const v=S.trv; if(v.c!=null&&v.c!==j) v.hist.push(v.c); v.c=j; v.sec=-1; trRender(); }
+function trClose(){ const o=$('trOv'); if(o) o.remove(); hideTip(); document.removeEventListener('keydown',trKey); }
+function trKey(e){ if(e.key==='Escape') trClose(); }
+function trRender(){ const v=S.trv, j=v.c, Y=+trY(v.y); let o=$('trOv'); if(!o){ o=document.createElement('div'); o.id='trOv'; o.className='trov'; document.body.append(o); o.onclick=e=>{ if(e.target===o) trClose(); }; document.addEventListener('keydown',trKey); }
+  const n=trName(j), back=v.hist.length?trName(v.hist[v.hist.length-1]):''; const fl=v.f;
+  o.innerHTML=`<div class="trp" role="dialog" aria-label="Comercio exterior de ${esc(n)}"><div class="trh"><div><div class="d-kicker">Comercio exterior de bienes · OEC (BACI, HS 2017)</div><h3>${esc(n)}</h3></div>
+    <div class="trctl">${back?`<button class="iconbtn sm" id="trBack">← ${esc(back)}</button>`:''}
+     <span class="seg sm"><button data-f="x" class="${fl==='x'?'on':''}">Exportaciones</button><button data-f="m" class="${fl==='m'?'on':''}">Importaciones</button><button data-f="b" class="${fl==='b'?'on':''}">Saldo comercial</button></span>
+     <label>Año <select id="trY">${TR.y.map(y=>`<option ${y===Y?'selected':''}>${y}</option>`).join('')}</select></label>
+     ${fl!=='b'?`<span class="seg sm"><button data-lv="h4" class="${v.lv==='h4'?'on':''}">Productos (HS4)</button><button data-lv="sec" class="${v.lv==='sec'?'on':''}">Secciones</button></span>`:''}
+     <button class="iconbtn sm" id="trMap" title="Colorea el mapa principal según el saldo bilateral con este país">Saldo en el mapa principal</button><button class="iconbtn sm" id="trX" aria-label="Cerrar">✕</button></div></div>
+   <div class="trb"><div class="trl"><div class="trtxt">${fl==='b'?trBalSummary(j,Y):trSummary(fl,j,Y)}</div><div class="ichart" id="trSer"></div>
+     <div class="note">Fuente: The Observatory of Economic Complexity (oec.world), a partir de BACI (CEPII), HS 2017. Valores corrientes en USD. Datos descargados en diciembre de 2026.</div></div>
+    <div class="trr">${fl==='b'?`<div class="trbox"><h4>Saldo comercial bilateral de ${esc(n)} · ${Y}</h4><div id="trW" class="trwbox"></div><div class="note">Verde: ${esc(n)} exporta a ese país más de lo que importa; rojo: déficit. Pulsa un país para ver su comercio.</div></div>`
+     :`<div class="trbox"><h4>${fl==='x'?'¿Qué exporta?':'¿Qué importa?'}${v.sec>=0?` · ${esc(TR.s[v.sec][1])} <button class="iconbtn sm" id="trAll">Todas las secciones</button>`:''}</h4><div id="trP" class="trtm"></div><div class="trkey">${TR.s.map((s,i)=>`<span data-sk="${i}" class="${v.sec===i?'on':''}"><i style="background:${s[2]}"></i>${esc(s[1])}</span>`).join('')}</div></div>
+      <div class="trbox"><h4>${fl==='x'?'¿A dónde exporta?':'¿De dónde importa?'}</h4><div id="trD" class="trtm"></div><div class="trkey">${Object.values(TRCONT).slice(0,6).map(c=>`<span><i style="background:${c[1]}"></i>${c[0]}</span>`).join('')}</div></div>`}</div></div></div>`;
+  $('trX').onclick=trClose; const bk=$('trBack'); if(bk) bk.onclick=()=>{ v.c=v.hist.pop(); v.sec=-1; trRender(); };
+  o.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{ v.f=b.dataset.f; v.sec=-1; trRender(); }); o.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{ v.lv=b.dataset.lv; v.sec=-1; trRender(); });
+  $('trY').onchange=e=>{ v.y=+e.target.value; trRender(); };
+  $('trMap').onclick=()=>{ trClose(); tbShow(j,Y); };
+  o.querySelectorAll('[data-sk]').forEach(s=>s.onclick=()=>{ const k=+s.dataset.sk; v.sec=v.sec===k?-1:k; if(v.sec>=0) v.lv='h4'; trRender(); }); const al=$('trAll'); if(al) al.onclick=()=>{ v.sec=-1; trRender(); };
+  /* serie temporal */
+  const big=Math.max(trTot('x',j,Y),trTot('m',j,Y))>=5e6, dv=big?1e6:1e3, un=big?'miles de millones de USD':'millones de USD';
+  const ser=fl==='b'?[{n:'Saldo comercial',c:'#2c6fbb',d:TR.y.map(y=>[y,(trTot('x',j,y)-trTot('m',j,y))/dv])}]
+    :[{n:'Exportaciones',c:'#1a9850',d:TR.y.map(y=>[y,trTot('x',j,y)/dv])},{n:'Importaciones',c:'#d73027',d:TR.y.map(y=>[y,trTot('m',j,y)/dv])}];
+  const se=$('trSer'); lineChart(se,{series:ser,m:['Comercio de bienes',un,'E','',1,'b',''],mark:Y,onPick:y=>{ v.y=y; trRender(); }});
+  se.querySelectorAll('*').forEach(e=>{ if(e.children.length===0&&/ver ese año en el mapa/.test(e.textContent)) e.textContent='Pulsa en el gráfico para cambiar de año · '+un; });
+  if(fl==='b'){ trWorld($('trW'),j,Y); return; }
+  requestAnimationFrame(()=>{ const pe=$('trP'), de=$('trD'); if(!pe) return;
+    treemap(pe,trProdGroups(fl,j,Y,v.lv,v.sec),{onClick:(x,g)=>{ if(v.sec<0){ v.sec=x.si; v.lv='h4'; trRender(); } }});
+    treemap(de,trPartGroups(fl,j,Y),{onClick:x=>{ if(x.p!=null&&trTot('x',x.p,Y)) trGo(x.p); },tip:x=>{ const B=trBal(j,Y).get(x.p)||0; return `<br><span class="${B>=0?'tbp':'tbn'}">Saldo bilateral: ${B>=0?'+':''}${fmU(B,true)}</span><br><span class="m">Pulsa para ver el comercio de ${esc(x.n)}</span>`; }}); }); }
+/* ---- saldo bilateral en el mapa principal ---- */
+function tbShow(j,y){ S.tb={j,y:+trY(y)}; const p=TR.pol[j]; if(S.map!=='pol'){ setMap('eco'); }
+  buildPol(); renderAll(); if(p>=0) selectP('c',p,false); zoomTo('all'); map.scrollIntoView({behavior:'smooth',block:'center'}); }
+function tbOff(){ S.tb=null; const L=$('tbLeg'); if(L) L.style.display='none'; if(S.map==='pol'){ buildPol(); renderAll(); } }
+function tbLegend(){ const L=legBox('tbLeg'); const on=S.tb&&TR&&S.map==='pol'; L.style.display=on?'':'none'; if(!on) return; const j=S.tb.j, Y=S.tb.y, br=tbBreaks(trBal(j,Y));
+  L.innerHTML=legHead('Saldo comercial bilateral de '+esc(trName(j)),'tb')+`<div class="bl-b"><div class="sub">Exportaciones menos importaciones de ${esc(trName(j))} con cada país · ${Y} · OEC</div>
+   <label class="sub">Año <select id="tbY">${TR.y.map(y=>`<option ${y===Y?'selected':''}>${y}</option>`).join('')}</select></label>${tbLegendRows(br)}<div><i style="background:#f3c623"></i>${esc(trName(j))}</div><div><i style="background:#e9e6e1"></i>Sin comercio registrado</div>
+   <div class="sub" style="cursor:pointer" id="tbOpen">Abrir el panel de comercio exterior →</div><div class="sub" style="cursor:pointer" id="tbOff">Quitar el saldo del mapa</div><div class="note">Intervalos por quintiles del valor absoluto del saldo. Pulsa un país para ver su comercio con ${esc(trName(j))}.</div></div>`;
+  wireMin(L); $('tbY').onchange=e=>{ S.tb.y=+e.target.value; buildPol(); renderAll(); }; $('tbOpen').onclick=()=>{ S.trv.y=S.tb.y; S.trv.f='b'; trOpen(j); }; $('tbOff').onclick=tbOff; }
+const _buildPol13=buildPol;
+buildPol=function(){ _buildPol13(); if(!S.tb||!TR||S.map!=='pol'){ tbLegend(); return; } const j=S.tb.j, Y=S.tb.y, B=trBal(j,Y), br=tbBreaks(B), sel=TR.pol[j];
+  gSp.querySelectorAll('.pol-c .pc').forEach(p=>{ const i=+p.dataset.pc, t=trIdx(POL.c[i]); const v=t!=null?B.get(t):null; p.style.fill=i===sel?'#f3c623':(v!=null?tbCol(v,br):'#e9e6e1'); p.classList.add('chf'); });
+  const cg=gSp.querySelector('.chg'); if(cg) cg.style.display='none'; const L=$('chLeg'); if(L) L.style.display='none'; tbLegend(); };
+map.addEventListener('pointermove',e=>{ if(!S.tb||!TR||S.map!=='pol'||drag) return; const t=e.target; if(!t.dataset||t.dataset.pc==null) return; const c=POL.c[+t.dataset.pc], k=trIdx(c), j=S.tb.j;
+  if(k===j){ showTip(`<b>${esc(c.n)}</b><span class="m">País de referencia del saldo</span>`,e); return; } if(k==null){ showTip(`<b>${esc(c.n)}</b><span class="m">Sin datos de comercio</span>`,e); return; }
+  const X=trOut(j,S.tb.y).get(k)||0, M=trIn(j,S.tb.y).get(k)||0; showTip(`<b>${esc(c.n)}</b><span class="m">Comercio con ${esc(trName(j))} · ${S.tb.y}</span>Exportaciones de ${esc(trName(j))}: ${fmU(X,true)}<br>Importaciones: ${fmU(M,true)}<br><b class="${X-M>=0?'tbp':'tbn'}">Saldo: ${X-M>=0?'+':''}${fmU(X-M,true)}</b>`,e); });
+const _setMap13=setMap; setMap=function(m){ if(m!=='hum'&&m!=='eco'&&m!=='pol'&&S.tb){ S.tb=null; const L=$('tbLeg'); if(L) L.style.display='none'; } _setMap13(m); };
+/* ---- indicadores de comercio para los mapas temáticos ---- */
+Object.assign(WBI,{
+ 'OEC_X':['Exportaciones de bienes','millones de USD','E','Comercio exterior (OEC)',0,'g','Valor de las exportaciones de mercancías (BACI-CEPII, HS 2017, vía OEC). China, Estados Unidos y Alemania son los mayores exportadores; las exportaciones de servicios no se incluyen.'],
+ 'OEC_M':['Importaciones de bienes','millones de USD','E','Comercio exterior (OEC)',0,'o','Valor de las importaciones de mercancías (BACI-CEPII vía OEC). Estados Unidos es el mayor importador del mundo.'],
+ 'OEC_B':['Saldo comercial de bienes','millones de USD','E','Comercio exterior (OEC)',0,'d','Exportaciones menos importaciones de mercancías. Grandes superávits en China, Alemania, Rusia, Arabia Saudí o Países Bajos; el mayor déficit corresponde a Estados Unidos.'],
+ 'OEC_COB':['Tasa de cobertura','% (export./import.)','E','Comercio exterior (OEC)',0,'n','Exportaciones de bienes en porcentaje de las importaciones. Por encima del 100 % hay superávit comercial.'],
+ 'OEC_XPC':['Exportaciones de bienes por habitante','USD','E','Comercio exterior (OEC)',0,'g','Exportaciones de mercancías divididas por la población (Banco Mundial). Destacan los pequeños países muy abiertos (Singapur, Irlanda, Países Bajos) y los exportadores de hidrocarburos.'],
+ 'OEC_SEC':['Principal sección exportada','categoría','E','Comercio exterior (OEC)',0,'cat','Sección del Sistema Armonizado con mayor valor exportado: distingue las economías especializadas en productos minerales (hidrocarburos), agrarias, textiles o de maquinaria.'],
+ 'OEC_DST':['Principal destino de las exportaciones','categoría','E','Comercio exterior (OEC)',0,'cat','País que recibe la mayor parte de las exportaciones de bienes de cada país: muestra las áreas de influencia comercial de China, Estados Unidos, la Unión Europea (Alemania, Francia) o Rusia.']});
+CATS.OEC_SEC={}; CATS.OEC_DST={};
+function buildDstCats(){ TR.s.forEach((s,i)=>CATS.OEC_SEC['s'+i]=[s[1],s[2]]); const cnt={}; Object.keys(TR.b['2024']).forEach(e=>{ const d=trTopDst(+e,2024); if(d!=null) cnt[d]=(cnt[d]||0)+1; });
+  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,11).map(x=>+x[0]); const pal=['#d23b2f','#2f6fd6','#f0b400','#7b3fc4','#2fa84f','#e07b1e','#16a3b8','#c2477d','#7d5a3c','#6c8b1e','#9e9ac8'];
+  top.forEach((p,i)=>CATS.OEC_DST['p'+p]=[trName(p),pal[i]]); CATS.OEC_DST.o=['Otros países','#c9c4bb']; }
+function trTopDst(j,y){ let b=null,bv=0; trOut(j,y).forEach((v,p)=>{ if(v>bv){ bv=v; b=p; } }); return b; }
+function oecVal(iso,k,y){ if(!TR){ ensureTrade().then(()=>{ if(S.map==='pol'&&chS()&&String(chS().k).startsWith('OEC_')){ buildPol(); renderAll(); } }).catch(()=>{}); return null; }
+  const j=trIso(iso); if(j==null) return null; if(y&&y<2018) return null; const Y=+trY(y); const x=trTot('x',j,Y), m=trTot('m',j,Y); if(!x&&!m) return null;
+  if(k==='OEC_X') return x?[Math.round(x/1000),Y]:null; if(k==='OEC_M') return m?[Math.round(m/1000),Y]:null; if(k==='OEC_B') return [Math.round((x-m)/1000),Y];
+  if(k==='OEC_COB') return m?[Math.round(x/m*1000)/10,Y]:null;
+  if(k==='OEC_XPC'){ const p=SOC?wbLast(iso,'SP.POP.TOTL',Y):null; return p&&x?[Math.round(x*1000/p[0]),Y]:null; }
+  if(k==='OEC_SEC'){ const G=trProdGroups('x',j,Y,'sec',-1).sort((a,b)=>b.v-a.v); return G[0]&&G[0].v?['s'+G[0].si,Y]:null; }
+  if(k==='OEC_DST'){ const d=trTopDst(j,Y); return d==null?null:[CATS.OEC_DST['p'+d]?'p'+d:'o',Y]; } return null; }
+const _wbVal13=wbVal; wbVal=function(iso,k,y){ return String(k).startsWith('OEC_')?oecVal(iso,k,y):_wbVal13(iso,k,y); };
+const _wbSK13=wbSeriesK; wbSeriesK=function(iso,k){ if(!String(k).startsWith('OEC_')) return _wbSK13(iso,k); if(!TR||k==='OEC_SEC'||k==='OEC_DST') return null; return TR.y.map(y=>{ const v=oecVal(iso,k,y); return v?[y,v[0]]:null; }).filter(Boolean); };
+/* ---- ficha de país en geografía económica ---- */
+const _selP13=selectP;
+selectP=function(k,i,zoom){ _selP13(k,i,zoom); if(S.map!=='pol'||k!=='c') return; const b=$('detail').querySelector('.d-body'); if(!b) return;
+  b.querySelectorAll('[data-chk^="OEC_SEC"],[data-chk^="OEC_DST"]').forEach(tr=>{ const kk=tr.dataset.chk, x=wbVal(isoOf(POL.c[i]),kk,0); if(x&&CATS[kk][x[0]]) tr.children[1].textContent=CATS[kk][x[0]][0]; });
+  b.querySelectorAll('.iInd option[value^="OEC_SEC"],.iInd option[value^="OEC_DST"]').forEach(o=>o.remove());
+  if(S.pm!=='eco'&&!S.tb) return;
+  if(!TR){ b.insertAdjacentHTML('afterbegin','<div class="sec trsec"><b>Comercio exterior</b><div class="note">Cargando los datos de comercio (OEC)…</div></div>'); ensureTrade().then(()=>{ if(S.sel&&S.sel.k==='c'&&S.sel.i===i) selectP('c',i,false); }).catch(()=>{ const s=b.querySelector('.trsec .note'); if(s) s.innerHTML='No se encuentra <code>img_geo/trade.js</code>.'; }); return; }
+  const c=POL.c[i], j=trIdx(c); let h='';
+  if(S.tb&&j!=null&&j!==S.tb.j){ const r=S.tb.j, Y=S.tb.y, X=trOut(r,Y).get(j)||0, M=trIn(r,Y).get(j)||0;
+    h+=`<div class="sec trsec"><b>Comercio con ${esc(trName(r))} · ${Y}</b>Exportaciones de ${esc(trName(r))} a ${esc(c.n)}: ${fmU(X)}<br>Importaciones de ${esc(trName(r))} desde ${esc(c.n)}: ${fmU(M)}<br><b class="${X-M>=0?'tbp':'tbn'}">Saldo para ${esc(trName(r))}: ${X-M>=0?'+':''}${fmU(X-M)}</b>
+      <div class="ictl"><button class="iconbtn sm" data-tbs="${j}">Ver el saldo de ${esc(c.n)}</button></div></div>`; }
+  if(j!=null&&trTot('x',j,2024)){ const Y=S.tb?S.tb.y:2024, x=trTot('x',j,Y), m=trTot('m',j,Y);
+    h+=`<div class="sec trsec"><b>Comercio exterior de bienes · ${Y}</b><table class="mini"><tr><td>Exportaciones</td><td>${fmU(x)}</td><td class="m">n.º ${trRank('x',j,Y)}</td></tr><tr><td>Importaciones</td><td>${fmU(m)}</td><td class="m">n.º ${trRank('m',j,Y)}</td></tr><tr><td>Saldo</td><td class="${x-m>=0?'tbp':'tbn'}">${x-m>=0?'+':''}${fmU(x-m)}</td><td class="m">${pctS(x,m)} cobertura</td></tr></table>
+      <div class="trmini" id="trMini"></div><div class="ictl"><button class="iconbtn sm" data-tro="x">Exportaciones</button><button class="iconbtn sm" data-tro="m">Importaciones</button><button class="iconbtn sm" data-tro="b">Saldo comercial</button>${S.tb&&S.tb.j===j?'':`<button class="iconbtn sm" data-tbs="${j}">Saldo en el mapa</button>`}</div><div class="note">Fuente: OEC (BACI, HS 2017). Pulsa los botones para abrir los gráficos interactivos.</div></div>`; }
+  if(!h) return; b.insertAdjacentHTML('afterbegin',h);
+  b.querySelectorAll('[data-tro]').forEach(x=>x.onclick=()=>{ S.trv.f=x.dataset.tro; S.trv.y=S.tb?S.tb.y:2024; S.trv.hist=[]; S.trv.c=null; trOpen(j); });
+  b.querySelectorAll('[data-tbs]').forEach(x=>x.onclick=()=>tbShow(+x.dataset.tbs,S.tb?S.tb.y:2024));
+  const mi=$('trMini'); if(mi) requestAnimationFrame(()=>treemap(mi,trProdGroups('x',j,S.tb?S.tb.y:2024,'h4',-1),{onClick:()=>{ S.trv.f='x'; S.trv.hist=[]; S.trv.c=null; trOpen(j); }})); };
+const _chLeg13=chLegend; chLegend=function(){ _chLeg13(); const s=chS&&chS(); if(!s||!String(s.k).startsWith('OEC_')) return; const L=$('chLeg'); if(!L) return; L.querySelectorAll('.sub').forEach(e=>{ e.innerHTML=e.innerHTML.replace('Banco Mundial','OEC (BACI)'); }); const n=L.querySelector('.note'); if(n) n.innerHTML=n.innerHTML.replace('Último dato disponible de cada país.','Datos de 2024 (el control de año permite ver 2018-2024).'); };
+const _chDef13=chDef; chDef=function(){ _chDef13(); const s=chS(); if(!String(s.k).startsWith('OEC_')) return; const d=$('detail'); d.querySelectorAll('.d-kicker').forEach(e=>e.textContent=e.textContent.replace('Banco Mundial','OEC')); d.querySelectorAll('.note').forEach(e=>{ if(/Banco Mundial/.test(e.textContent)) e.innerHTML='Fuente: The Observatory of Economic Complexity (oec.world), a partir de BACI (CEPII), HS 2017; población del Banco Mundial. Datos descargados en diciembre de 2026.'; }); };
 
 </script>
 </body>
